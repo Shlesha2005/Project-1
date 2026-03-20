@@ -1,0 +1,530 @@
+Array
+(
+    [counselor_id] => 4
+    [message] => niceeeeee
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => ayeeee
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => nicce season
+    [rating] => 4
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => lol nic eason
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => lolcbebe
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => nie22456
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-22
+    [time_slot] => 13:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => loll
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => niceeww
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => niceeew
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-22
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => 5/5
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => ok
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => niceeqe
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => nice
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => ljojojo
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => okie
+    [rating] => 5
+)
+Array
+(
+    [phone] => 9823276677
+    [bio] => hi
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => test1
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-23
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => hi
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-28
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => 8:53
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [message] => lol
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 15
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 6
+    [message] => lole
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [date_only] => 2026-01-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 4
+    [appointment_id] => 48
+    [message] => hie
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [appointment_id] => 48
+    [message] => ncie
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [appointment_id] => 48
+    [message] => ncie
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 4
+    [appointment_id] => 51
+    [message] => niceee
+    [rating] => 5
+)
+Array
+(
+    [phone] => 9837429874
+    [bio] => hello im shlesha
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 13:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 52
+    [message] => nice 
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-05
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-05
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-06
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-10
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 52
+    [message] => nicw
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-09
+    [time_slot] => 1:00 
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 55
+    [message] => nice season
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-12
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-12
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 57
+    [message] => hi
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-12
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 57
+    [message] => nice
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-20
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 59
+    [message] => it was good
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-20
+    [time_slot] => 03:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 60
+    [message] => nice session!
+    [rating] => 5
+)
+Array
+(
+    [phone] => 9837429874
+    [bio] => hello im a student
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-02-24
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-03-02
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 18
+    [appointment_id] => 62
+    [message] => nice season
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-03-02
+    [time_slot] => 03:00
+)
+Array
+(
+    [counselor_id] => 18
+    [date_only] => 2026-03-02
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 23
+    [date_only] => 2026-03-02
+    [time_slot] => 01:00
+)
+Array
+(
+    [counselor_id] => 23
+    [appointment_id] => 65
+    [message] => Working Feedback module!!
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 29
+    [date_only] => 2026-03-02
+    [time_slot] => 11:00
+)
+Array
+(
+    [counselor_id] => 29
+    [appointment_id] => 66
+    [message] => working feedback module
+    [rating] => 5
+)
+Array
+(
+    [counselor_id] => 29
+    [date_only] => 2026-03-06
+    [time_slot] => 03:00
+)
